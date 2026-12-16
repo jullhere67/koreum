@@ -224,3 +224,94 @@ body.dark-mode #home a {
     background-color: #eeeeee;
     color: #121212;
 }
+
+/* First lesson */
+
+.lesson-container {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.lesson-number {
+    color: #0047AB;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.lesson-progress {
+    margin: 25px 0;
+}
+
+#progress-text {
+    text-align: right;
+    font-size: 14px;
+}
+
+.progress-track {
+    height: 6px;
+    background: #dddddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progress-bar {
+    height: 100%;
+    background: #0047AB;
+    border-radius: 10px;
+    transition: width 0.3s;
+}
+
+.letter-card {
+    background: white;
+    border: 1px solid #dddddd;
+    border-radius: 20px;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#letter {
+    font-size: 120px;
+    color: #0047AB;
+    margin: 20px 0;
+}
+
+#romanization {
+    font-size: 30px;
+}
+
+#example {
+    font-size: 24px;
+    margin-top: 15px;
+}
+
+.lesson-controls {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.lesson-controls button {
+    background: #202020;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 24px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.lesson-controls button:disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+
+body.dark-mode .letter-card {
+    background: #222222;
+    border-color: #444444;
+}
+
+body.dark-mode #letter {
+    color: #7daaff;
+}
