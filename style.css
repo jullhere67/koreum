@@ -128,3 +128,15 @@ footer {
         padding: 20px;
     }
 }
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.logo-star {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+}
