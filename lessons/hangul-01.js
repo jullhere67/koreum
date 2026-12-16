@@ -45,3 +45,20 @@ prevBtn.addEventListener("click", () => {
 });
 
 showLetter();
+
+// Pronunciation
+
+const soundBtn = document.getElementById("sound-btn");
+
+soundBtn.addEventListener("click", () => {
+    speechSynthesis.cancel();
+
+    const speech = new SpeechSynthesisUtterance(
+        letters[currentIndex].example
+    );
+
+    speech.lang = "ko-KR";
+    speech.rate = 0.8;
+
+    speechSynthesis.speak(speech);
+});

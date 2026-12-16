@@ -315,3 +315,26 @@ body.dark-mode .letter-card {
 body.dark-mode #letter {
     color: #7daaff;
 }
+
+/* Pronunciation button */
+
+#sound-btn {
+    width: 52px;
+    height: 52px;
+    margin-top: 20px;
+    border: 1px solid #dddddd;
+    border-radius: 50%;
+    background: transparent;
+    font-size: 24px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#sound-btn:hover {
+    background: #e8effa;
+    border-color: #0047AB;
+}
+
+body.dark-mode #sound-btn {
+    border-color: #555555;
+}
