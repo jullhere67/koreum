@@ -140,3 +140,28 @@ footer {
     height: 42px;
     flex-shrink: 0;
 }
+.language-switcher {
+    display: flex;
+    gap: 5px;
+}
+
+.language-switcher button {
+    background: transparent;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    padding: 7px 12px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.language-switcher button:hover {
+    border-color: #0047ab;
+    color: #0047ab;
+}
+
+.language-switcher button.active {
+    background: #0047ab;
+    color: white;
+    border-color: #0047ab;
+}
