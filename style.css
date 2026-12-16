@@ -165,3 +165,62 @@ footer {
     color: white;
     border-color: #0047ab;
 }
+#theme-toggle {
+    background: transparent;
+    border: 1px solid #dddddd;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+    font-size: 23px;
+    cursor: pointer;
+    color: inherit;
+}
+
+body {
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #eeeeee;
+}
+
+body.dark-mode header,
+body.dark-mode footer {
+    background-color: #1c1c1c;
+    border-color: #333333;
+}
+
+body.dark-mode section {
+    background-color: #121212;
+}
+
+body.dark-mode nav a,
+body.dark-mode h1,
+body.dark-mode h2 {
+    color: #eeeeee;
+}
+
+body.dark-mode p {
+    color: #bcbcbc;
+}
+
+body.dark-mode .card {
+    background-color: #222222;
+    border-color: #333333;
+}
+
+body.dark-mode .language-switcher button,
+body.dark-mode #theme-toggle {
+    color: #eeeeee;
+    border-color: #555555;
+}
+
+body.dark-mode .language-switcher button.active {
+    background-color: #0047ab;
+}
+
+body.dark-mode #home a {
+    background-color: #eeeeee;
+    color: #121212;
+}

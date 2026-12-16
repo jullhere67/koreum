@@ -80,3 +80,19 @@ document.addEventListener("DOMContentLoaded", () => {
     const savedLanguage = localStorage.getItem("language");
     setLanguage(translations[savedLanguage] ? savedLanguage : "ru");
 });
+
+const themeToggle = document.getElementById("theme-toggle");
+
+function setTheme(isDark) {
+    document.body.classList.toggle("dark-mode", isDark);
+
+    themeToggle.textContent = isDark ? "☀" : "☾";
+
+    localStorage.setItem("theme", isDark ? "dark" : "light");
+}
+
+setTheme(localStorage.getItem("theme") === "dark");
+
+themeToggle.addEventListener("click", () => {
+    setTheme(!document.body.classList.contains("dark-mode"));
+});
