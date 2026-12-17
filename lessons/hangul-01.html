@@ -25,15 +25,23 @@
         </h1>
 
         <nav>
-            <a href="../index.html">Главная</a>
-        </nav>
+    <a id="home-link" href="../index.html">Главная</a>
+</nav>
+
+<div class="language-switcher">
+    <button onclick="setLanguage('ru')">RU</button>
+    <button onclick="setLanguage('en')">EN</button>
+    <button onclick="setLanguage('ko')">한국어</button>
+</div>
+
+<button id="theme-toggle" aria-label="Toggle theme">☾</button>
     </header>
 
     <main class="lesson-container">
 
         <p class="lesson-number">한글 · 01</p>
 
-        <h2>Основные гласные</h2>
+        <h2 id="lesson-title">Основные гласные</h2>
 
         <p id="lesson-description">
             Познакомься с шестью корейскими гласными.
@@ -48,10 +56,17 @@
         </div>
 
         <div class="letter-card">
-            <p>Гласная</p>
+            <p id="letter-type">Гласная</p>
             <div id="letter">ㅏ</div>
             <h3 id="romanization">a</h3>
             <p id="example">아</p>
+            <div class="pronunciation-guide">
+    <h3 id="pronunciation-title">Произношение</h3>
+    <p id="pronunciation"></p>
+
+    <h3 id="articulation-title">Как произносить</h3>
+    <p id="articulation"></p>
+</div>
             <button id="sound-btn" aria-label="Listen">
     🔊
 </button>

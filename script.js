@@ -56,7 +56,7 @@ function setLanguage(lang) {
 
     const cards = document.querySelectorAll("#lessons p");
 
-    cards[0].textContent = t.alphabet;
+    cards[0].querySelector("a").textContent = t.alphabet;
     cards[1].textContent = t.pronunciation;
     cards[2].textContent = t.grammar;
     cards[3].textContent = t.vocabulary;

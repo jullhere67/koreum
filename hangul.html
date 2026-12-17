@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KOREUM — 한글</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+
+<body>
+
+    <header>
+        <h1 class="logo">
+            <svg viewBox="0 0 100 100" class="logo-star">
+                <path d="M50 5 Q50 50 5 50 Q50 50 50 95 Z"
+                      fill="#CD2E3A"/>
+                <path d="M50 5 Q50 50 95 50 Q50 50 50 95 Z"
+                      fill="#0047AB"/>
+            </svg>
+            KOREUM
+        </h1>
+
+        <nav>
+            <a id="home-link" href="index.html">Главная</a>
+        </nav>
+
+        <div class="language-switcher">
+            <button onclick="setLanguage('ru')">RU</button>
+            <button onclick="setLanguage('en')">EN</button>
+            <button onclick="setLanguage('ko')">한국어</button>
+        </div>
+
+        <button id="theme-toggle" aria-label="Toggle theme">☾</button>
+    </header>
+
+    <main class="category-container">
+
+        <h2 id="category-title">한글 — Алфавит</h2>
+
+        <p id="category-description">
+            Познакомься с корейской письменностью.
+        </p>
+
+        <div class="lesson-list">
+
+            <a class="lesson-item" href="lessons/hangul-01.html">
+                <span class="lesson-number">01</span>
+                <div>
+                    <h3 id="lesson-title">Основные гласные</h3>
+                    <p id="lesson-info">6 гласных · Произношение</p>
+                </div>
+                <span class="lesson-arrow">→</span>
+            </a>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 KOREUM</p>
+    </footer>
+
+    <script src="hangul.js"></script>
+
+</body>
+</html>
