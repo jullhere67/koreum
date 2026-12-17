@@ -245,8 +245,12 @@ body.dark-mode .language-switcher button.active {
 }
 
 body.dark-mode #home a {
-    background-color: #eeeeee;
-    color: #121212;
+    background-color: #0047AB;
+    color: #ffffff;
+}
+
+body.dark-mode #home a:hover {
+    background-color: #005dcc;
 }
 
 /* First lesson */
@@ -361,4 +365,22 @@ body.dark-mode #letter {
 
 body.dark-mode #sound-btn {
     border-color: #555555;
+}
+/* Dark mode improvements */
+
+body.dark-mode #lessons p {
+    background-color: #222222;
+    border-color: #333333;
+}
+
+body.dark-mode #lessons p:nth-of-type(odd) {
+    color: #ff7b85;
+}
+
+body.dark-mode #lessons p:nth-of-type(even) {
+    color: #7daaff;
+}
+
+body.dark-mode #home p {
+    color: #bcbcbc;
 }
