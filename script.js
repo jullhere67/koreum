@@ -4,6 +4,7 @@ const translations = {
         home: "Главная",
         lessons: "Обучение",
         about: "О проекте",
+        news: "Новости",
         welcome: "Открой для себя мир корейского языка.",
         start: "Начать обучение",
         alphabet: "한글 — Алфавит",
@@ -17,6 +18,7 @@ const translations = {
         home: "Home",
         lessons: "Learn",
         about: "About",
+        news: "News",
         welcome: "Discover the world of the Korean language.",
         start: "Start learning",
         alphabet: "한글 — Alphabet",
@@ -30,6 +32,7 @@ const translations = {
         home: "홈",
         lessons: "학습",
         about: "프로젝트 소개",
+        news: "소식",
         welcome: "한국어의 세계를 만나 보세요.",
         start: "학습 시작하기",
         alphabet: "한글",
@@ -63,6 +66,11 @@ function setLanguage(lang) {
 
     document.querySelector("#about h2").textContent = t.about;
     document.querySelector("#about p").textContent = t.description;
+
+    document.querySelector('nav a[href="#news"]').textContent = t.news;
+document.querySelector("#news h2").textContent = t.news;
+
+renderNews(lang);
 
     const buttons = document.querySelectorAll(".language-switcher button");
 

@@ -21,10 +21,11 @@
     KOREUM
 </h1>
         <nav>
-            <a href="#home">Главная</a>
-            <a href="#lessons">Обучение</a>
-            <a href="#about">О проекте</a>
-        </nav>
+    <a href="#home">Главная</a>
+    <a href="#lessons">Обучение</a>
+    <a href="#about">О проекте</a>
+    <a href="#news">Новости</a>
+</nav>
         <div class="language-switcher">
     <button onclick="setLanguage('ru')">RU</button>
     <button onclick="setLanguage('en')">EN</button>
@@ -55,12 +56,18 @@
             <p>KOREUM — бесплатная платформа
             для изучения корейского языка.</p>
         </section>
+
+        <section id="news">
+    <h2>Новости</h2>
+    <div id="news-list" class="news-list"></div>
+</section>
     </main>
 
     <footer>
         <p>© 2026 KOREUM</p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="news.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
