@@ -1,4 +1,22 @@
 const newsItems = [
+{
+    date: "2026-12-21",
+    ru: {
+        category: "Новый раздел",
+        title: "На KOREUM появился раздел новостей",
+        text: "Теперь здесь можно следить за развитием проекта, обновлениями платформы, новыми уроками и важными анонсами."
+    },
+    en: {
+        category: "New section",
+        title: "KOREUM introduces a news section",
+        text: "You can now follow the project's development, platform updates, new lessons and important announcements."
+    },
+    ko: {
+        category: "새로운 기능",
+        title: "KOREUM 소식 페이지 추가",
+        text: "이제 프로젝트의 발전 과정, 플랫폼 업데이트, 새로운 학습 콘텐츠 및 주요 공지사항을 확인할 수 있습니다."
+    }
+},
     {
     date: "2026-12-18",
     ru: {
